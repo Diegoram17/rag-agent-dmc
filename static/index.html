@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AcadBot</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="chat-wrapper">
+  <header>
+    <div class="header-info">
+      <div class="avatar">🎓</div>
+      <div class="header-text">
+        <h2>AcadBot</h2>
+        <span>En línea</span>
+      </div>
+    </div>
+    <button class="btn-reset" onclick="resetChat()">Nueva sesión</button>
+  </header>
+
+  <div id="chat"></div>
+
+  <footer>
+    <input id="input" placeholder="Escribe tu pregunta..." autocomplete="off" />
+    <button id="btn-send" onclick="sendMessage()">&#10148;</button>
+  </footer>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

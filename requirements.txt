@@ -1,0 +1,24 @@
+# ── LangChain core ───────────────────────────────────────────────────────────
+langchain==1.2.15
+langchain-community==0.3.31
+langchain-text-splitters==1.1.2
+
+# ── LLM: Google Gemini ───────────────────────────────────────────────────────
+langchain-google-genai==4.2.2
+google-generativeai==0.8.5
+
+# ── Embeddings ────────────────────────────────────────────────────────────────
+sentence-transformers==5.4.1
+
+# ── Vectorstore ───────────────────────────────────────────────────────────────
+faiss-cpu==1.12.0
+
+# ── Carga de PDFs ─────────────────────────────────────────────────────────────
+pypdf==5.9.0
+
+# ── Variables de entorno ──────────────────────────────────────────────────────
+python-dotenv==1.2.2
+
+fastapi                            # Framework web para construir APIs
+uvicorn                            # Servidor ASGI para ejecutar FastAPI
+slowapi                           # Middleware para limitar la tasa de solicitudes (rate limiting)  
